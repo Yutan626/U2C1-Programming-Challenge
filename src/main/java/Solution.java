@@ -7,23 +7,51 @@ public class Solution {
     public Solution() {}
 
     public String everyOtherChar(String str) {
-        //implement code here
-        return "";
+        String result = "";  
+        for (int i = 0; i < str.length(); i += 2) {
+            if (str.charAt(i) != ' ') {
+                result += str.charAt(i);
+            }
+        }
+        return result;
     }
 
     public int halvingSteps(int num) {
-        //implement code here
-        return 0;
+        int result = 0;
+
+        while (num > 1) { 
+            num = num / 2;
+            result++;
+        }
+        
+        return result;
     }
 
     public double factorial(int num) {
-        //implement code here
-        return 0;
+        
+        double result = 1;
+        for (int i = 1; i <= num; i++) {
+            result = result * i;
+        }
+        
+        if (num == 0) {
+            return 1;
+        } else {
+            return result;
+        }
     }
 
     public String rightTriangle(int rows, String symbol) {
-        //implement code here
-        return "";
+        String result = "";
+
+        for (int i = 1; i <= rows; i++) {
+            for (int j = 1; j <= i; j++) {
+                result += symbol;
+            }
+            result += "\n";
+        }
+
+        return result;
     }
 
 }
